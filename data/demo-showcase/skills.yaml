@@ -1,0 +1,80 @@
+type: entry-list
+order: 0
+zone: sidebar
+title: 核心能力
+style:
+- sw-section
+- sw-header
+items:
+- blocks:
+  - heading:
+      text: AI 应用
+      style: [sw-title]
+    body:
+      items:
+      - Agent 编排 / RAG / Function Calling / 评测与回放
+      style: [sw-body]
+- blocks:
+  - heading:
+      text: 语言
+      style: [sw-title]
+    body:
+      items:
+      - TypeScript / Python / Node.js / SQL
+      style: [sw-body]
+- blocks:
+  - heading:
+      text: 前端
+      style: [sw-title]
+    body:
+      items:
+      - React 18 / Next.js / Vite / Tailwind
+      style: [sw-body]
+- blocks:
+  - heading:
+      text: 数据与检索
+      style: [sw-title]
+    body:
+      items:
+      - PostgreSQL / pgvector / Redis / Elasticsearch
+      style: [sw-body]
+- blocks:
+  - heading:
+      text: 工程与云
+      style: [sw-title]
+    body:
+      items:
+      - Docker / Kubernetes / OpenTelemetry / CI/CD
+      style: [sw-body]
+- blocks:
+  - heading:
+      text: 安全与权限
+      style: [sw-title]
+    body:
+      items:
+      - 多租户隔离 / RBAC / 配额限流 / 数据脱敏
+      style: [sw-body]
+- blocks:
+  - heading:
+      text: 团队
+      style: [sw-title]
+    body:
+      items:
+      - 8 人团队 / 技术评审 / 校招与导师
+      style: [sw-body]
+
+reference:
+  2026-11-28 讨论口径： >
+    技能只保留能被项目证据支撑的七组：
+    AI 应用、语言、前端、数据与检索、工程与云、安全与权限、团队。
+    不写“精通”，不堆砌数据库和框架名。
+  证据对应： >
+    安全与权限 = AgentFlow 的多租户隔离、RBAC、配额与数据脱敏；
+    后端能力不单列，Node.js BFF 与 FastAPI 已在经历里出现；
+    团队 = 8 人直接汇报 + 技术评审 + 校招导师。
+  红线： >
+    不写不会的库；不写“源码级”；
+    Python 只写到能写服务与评测脚本，不按算法岗包装。
+  面试可展开点： >
+    RAG 链路里 pgvector 与 Elasticsearch 各自解决什么问题；
+    Node.js BFF 如何做聚合与降级；8 人团队如何分工。

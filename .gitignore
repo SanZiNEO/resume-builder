@@ -1,6 +1,9 @@
 # 输出文件（构建产物 + 截图/PDF，全部不追踪）
 output/
 
+# 样式手册导出物（大文件，不追踪）
+preview/
+
 # 系统文件
 Thumbs.db
 .DS_Store

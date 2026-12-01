@@ -1,0 +1,20 @@
+{
+  "name": "resume-builder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Resume Builder：YAML 简历 → HTML / PDF / 长图 / 分页 PNG，含样式手册生成器。",
+  "scripts": {
+    "build": "pnpm --filter @resume/core build",
+    "test": "pnpm --filter @resume/core test",
+    "validate": "node make.mjs validate --person demo",
+    "dev": "pnpm --filter @resume/core build && node make.mjs watch --person demo",
+    "styles": "node scripts/style-book.mjs",
+    "style-book": "node scripts/style-book.mjs"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1",
+    "puppeteer-core": "^25.16.0",
+    "yaml": "2.9.1"
+  }
+}

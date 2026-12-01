@@ -1,0 +1,16 @@
+title: 代表项目
+order: 30
+zone: main
+style:
+- sw-section
+- sw-header
+
+reference:
+  板块口径： >
+    代表项目只放两个能证明“平台化 + 评测工程化”的项目：
+    AgentFlow 讲架构与规模，EvalOps 讲评测与回归；不写课程作业和 Demo。
+  红线： >
+    不写客户真名；不把团队成果写成个人独揽。
+  面试可展开点： >
+    为什么先做 AgentFlow 再做 EvalOps；
+    两个项目之间如何复用评测集、Trace 与发布流程。

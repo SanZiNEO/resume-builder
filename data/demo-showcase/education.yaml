@@ -1,0 +1,33 @@
+type: entry-list
+order: 10
+zone: sidebar
+title: 教育背景
+style:
+- sw-section
+- sw-header
+items:
+- heading:
+    text: 东南理工大学 · 软件工程
+    style: [sw-title]
+  sub:
+    text: 本科 · 2016.09 – 2020.06
+    style: [sw-sub]
+  body:
+    items:
+    - GPA 3.8/4.0，专业前 5%；两届校级一等奖学金。
+    - 全国大学生软件创新大赛华东赛区一等奖（2019）。
+    style: [sw-body, dot-list]
+  style: [sw-card]
+
+reference:
+  学历设定（全虚构）： >
+    东南理工大学，软件工程，本科，2016.09–2020.06。
+    学校与成绩均为演示虚构，不对应任何真实个人。
+  2026-11-28 讨论口径： >
+    教育只保留学校、专业、学历、GPA、排名、一个竞赛；
+    不写课程清单、不写高考成绩、不写与 AI 无关的社团。
+  红线： >
+    不虚构奖项；不写“优秀毕业生”等没有证据的称号。
+  面试可展开点： >
+    软件创新大赛的项目分工与技术难点；
+    GPA 与排名能证明学习能力，但不主动展开。

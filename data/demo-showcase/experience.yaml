@@ -1,0 +1,71 @@
+type: entry-list
+order: 20
+title: 工作经历
+style:
+- sw-section
+- sw-header
+items:
+- heading:
+    text: 某头部云厂商 · AI 应用架构师 / 技术负责人
+    style: [sw-title]
+  meta:
+    text: 2023.04 – 至今
+    style: [sw-meta]
+  sub:
+    text: AI Agent 平台 / RAG / 团队管理
+    style: [sw-sub]
+  body:
+    items:
+    - 从 0 到 1 设计 AgentFlow 企业级 Agent 编排平台：12 条业务线、200+ 客户，首年 ARR 4,200 万。
+    - 重构多租户 RAG 检索链路（Hybrid Search + Rerank + 语义缓存），P95 1.8s→240ms，单次问答成本 0.42→0.11 元。
+    style: [sw-body, dot-list]
+  style: [sw-card]
+- heading:
+    text: 某独角兽 SaaS · 高级全栈工程师
+    style: [sw-title]
+  meta:
+    text: 2021.07 – 2023.03
+    style: [sw-meta]
+  sub:
+    text: 低代码工作流 / React / Node.js BFF
+    style: [sw-sub]
+  body:
+    items:
+    - 主导低代码工作流引擎（JSON Schema + 插件化节点）：60+ 企业流程，实施周期 2 周→3 天。
+    - 重构 React 18 前端与 Node BFF：LCP 4.1s→1.6s，包体 2.8MB→920KB，P99 1.2s→280ms。
+    - 建 CI/CD 与可观测性体系，发布频率 2 次/周→每日，线上事故同比下降 70%。
+    style: [sw-body, dot-list]
+  style: [sw-card]
+- heading:
+    text: 某 AI 创业公司 · 全栈工程师
+    style: [sw-title]
+  meta:
+    text: 2020.07 – 2021.06
+    style: [sw-meta]
+  sub:
+    text: 0→1 MVP / Next.js / FastAPI
+    style: [sw-sub]
+  body:
+    items:
+    - 第 3 号员工，2 个月上线 MVP（Next.js + FastAPI + pgvector），拿下 30 家种子客户。
+    - 负责前端、API 与部署，单周迭代 2 版；搭 Playwright 回归，核心路径覆盖率 85%。
+    style: [sw-body, dot-list]
+  style: [sw-card]
+
+reference:
+  2026-11-28 讨论口径： >
+    三段经历按“全栈执行 → 工程化 → AI 架构与管理”递进：
+    创业公司证明 0→1 和交付速度；SaaS 证明工程化与性能；云厂商证明架构、评测与带团队。
+    每段只保留 2–3 条最硬的 STAR 要点，不写日常开发流水账。
+  数字口径： >
+    ARR 4,200 万 = 平台首年订阅收入；200+ 客户 = 付费企业数；
+    P95 1.8s→240ms = 线上 7 天采样；成本 0.42→0.11 元 = 单次问答均值；
+    成功率 71%→90% 与 4 小时全量回归放在 EvalOps 项目展开；
+    LCP 4.1s→1.6s = 75 分位；包体 2.8MB→920KB = gzip 后首屏资源。
+  红线： >
+    不写未上线项目；不写真实客户名；不写“行业第一”等无法证明的表述；
+    不把团队成果全部写成个人成果。
+  面试可展开点： >
+    为什么先做编排再做评测；多租户如何隔离与限流；
+    P95 从 1.8s 降到 240ms 具体改了哪几层；
+    带 8 人团队时如何做技术评审、排期和 on-call。

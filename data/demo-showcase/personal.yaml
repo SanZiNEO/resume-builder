@@ -1,0 +1,37 @@
+type: entry-list
+zone: header
+order: 0
+title: ""
+items:
+- blocks:
+  - heading:
+      text: ${NAME}
+      style:
+      - large-heading
+    sub: AI 应用架构师 / 高级全栈工程师
+    body:
+    - '{icon:phone} ${PHONE}　　{icon:email} ${EMAIL}　　{icon:map-pin} 杭州 / 上海'
+    - 6 年 AI 应用与全栈经验 · 带 8 人团队 · 当前看 AI 应用架构 / 技术负责人机会
+    style:
+    - text-muted
+
+reference:
+  演示身份（全虚构）： >
+    演示候选人（虚构姓名，由 NAME 注入），男，29 岁，东南理工大学软件工程本科，2020 届。
+    6 年 AI 应用与全栈经验，现任某头部云厂商 AI 应用架构师 / 技术负责人。
+    姓名、电话、邮箱均为虚构演示值，不对应任何真实个人。
+  隐私隔离机制： >
+    personal.yaml 只写 ${NAME}、${PHONE}、${EMAIL} 三个占位符，不落任何真实联系方式。
+    构建时由构建入口从环境变量注入（NAME=... PHONE=... EMAIL=...），
+    渲染前 reference 整块被截断，因此 AI 与仓库只见到占位符，成品里才出现真实值。
+    换人使用时只改环境变量，不改 YAML，也不会把隐私写进 git 历史。
+  2026-11-28 讨论口径： >
+    目标岗位锁定“AI 应用架构师 / 技术负责人”，不投纯算法、纯前端。
+    简历主线：Agent 平台从 0 到 1 → RAG 性能与成本 → 评测体系 → 团队管理。
+    联系方式只留电话、邮箱、城市，不写微信、住址、身份证号。
+  红线： >
+    不写未上线项目；不写无法解释的数字；不写真实公司名与客户名。
+    所有数字必须能在面试中讲清统计口径。
+  面试可展开点： >
+    AgentFlow 的多租户隔离与配额；RAG 召回率与延迟的取舍；
+    评测集如何构造、LLM-as-judge 如何校准；8 人团队如何分工与 review。

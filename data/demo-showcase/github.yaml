@@ -1,0 +1,30 @@
+type: entry-list
+order: 20
+zone: sidebar
+title: 开源与影响
+style:
+- sw-section
+- sw-header
+items:
+- heading:
+    text: github.com/linzhixing
+    style: [sw-title]
+  body:
+    items:
+    - agent-eval-kit：Agent 评测工具，1.8k star，20+ 团队用于回归测试。
+    - 技术博客年均 12 篇，聚焦 Agent 工程化、RAG 评测与成本优化。
+    style: [sw-body]
+  style: [sw-card]
+
+reference:
+  链接设定（全虚构）： >
+    github.com/linzhixing 与 agent-eval-kit 均为演示虚构，
+    不对应任何真实账号或仓库。
+  2026-11-28 讨论口径： >
+    开源只写一个有 star、能演示、与岗位强相关的仓库；
+    博客只写数量和主题，不列文章标题。
+  红线： >
+    不写空仓库；不写公司内部代码；不写无法打开的链接。
+  面试可展开点： >
+    agent-eval-kit 的评测模型与 CLI 设计；
+    为什么把评测做成开发者工具而不是平台功能。
