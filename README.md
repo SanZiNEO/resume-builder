@@ -14,13 +14,13 @@
 | :---: | :---: | :---: |
 | ![极简瑞士风格成品](docs/showcase-modern.png) | ![杂志编辑风格成品](docs/showcase-editorial.png) | ![双色调风格成品](docs/showcase-creative.png) |
 
-| 便当盒（`bn`） | 侘寂（`wb`） | 单色极简（`mc`） |
+| 便当盒（`bn`） | 侘寂（`wb`） | 报纸活字（`np`） |
 | :---: | :---: | :---: |
-| ![便当盒风格成品](docs/showcase-bento.png) | ![侘寂风格成品](docs/showcase-wabi.png) | ![单色极简风格成品](docs/showcase-monochrome.png) |
+| ![便当盒风格成品](docs/showcase-bento.png) | ![侘寂风格成品](docs/showcase-wabi.png) | ![报纸活字风格成品](docs/showcase-newsprint.png) |
 
-| 学术论文（`ac`） | 报纸活字（`np`） | 合同文书（`lg`） |
+| 包豪斯（`bh`） | 孟菲斯（`mp`） | 孔版印刷（`rs`） |
 | :---: | :---: | :---: |
-| ![学术论文风格成品](docs/showcase-academic.png) | ![报纸活字风格成品](docs/showcase-newsprint.png) | ![合同文书风格成品](docs/showcase-legal.png) |
+| ![包豪斯风格成品](docs/showcase-bauhaus.png) | ![孟菲斯风格成品](docs/showcase-memphis.png) | ![孔版印刷风格成品](docs/showcase-risograph.png) |
 
 内置 **54 套完整风格、999 个原子 CSS 样式**，支持一键生成样式手册与预览画廊：
 
