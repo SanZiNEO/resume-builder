@@ -49,3 +49,6 @@ dist/
 *.tgz
 pnpm-lock.yaml
 pnpm-debug.log*
+
+# 宣传封面 HTML 源文件（仅保留渲染后的 PNG）
+docs/cover-2x1.html
